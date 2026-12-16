@@ -1,3 +1,7 @@
+
+[![Java CI with Maven](https://github.com/inthey2k/utm-backup-manager/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/inthey2k/utm-backup-manager/actions/workflows/ci.yml)
+
+
 [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Releases](https://github.com/inthey2k/utm-backup-manager/releases)
 
 # UTM Backup Manager
