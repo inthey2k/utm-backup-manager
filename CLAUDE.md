@@ -42,3 +42,20 @@ Read the relevant code, tests, `README.md`, and `ROADMAP.md` before making subst
 - Be direct and specific.
 - For substantial architectural changes, briefly state the proposed design and affected areas before implementation.
 - At the end of implementation work, summarize changed files, verification actually run, remaining caveats, and relevant documentation updates.
+
+## graphify
+This project optionally uses Graphify for graph-based context retrieval, software architecture analysis, and AI-assisted development.
+
+If Graphify is installed and graphify-out/graph.json exists:
+- Consult the knowledge graph before searching or reading source files for codebase questions. Apply this rule to subagents exploring the codebase.
+- Use graphify def, graphify callers, graphify callees, graphify chain, graphify importers, graphify tests, and graphify outline for precise structural lookups.
+- Use graphify query "<question>" for broader questions spanning multiple files.
+- Use graphify path "<A>" "<B>" to investigate relationships and graphify explain "<concept>" for focused analysis.
+- Prefer scoped graph queries over reading the entire graph report.
+- Use the graph to identify relevant source locations, but inspect the actual source code and tests whenever necessary to verify behavior or implement changes.
+- If graphify-out/wiki/index.md exists, use it for broad navigation.
+- After modifying code, run graphify update . to keep the graph current.
+
+If Graphify is unavailable or no knowledge graph exists, fall back to conventional source code analysis.
+
+Generated files under graphify-out/ are local development artifacts and must not be committed to the repository.
