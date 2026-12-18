@@ -380,10 +380,14 @@ Later, you can add individual notes to a single VM backup (see below).
 ### Backup Progress
 Once the backup has started, no second backup can be initiated until it is finished. The overview
 page shows the current progress of copying the file, indicating the currently backed-up VM with a 
-spinning icon, and the waiting VM(s) with a clock icon. The progress shows the percentage and the
-copied size, for example `34 % copied (48 of 117 GB)`, and the currently backed-up VM shows its own
-copied and total size, for example `48 / 117 GB`. The browser tab title shows the running backup or
-deletion, and a finished job is shown there until you focus the tab again.
+spinning icon, and the waiting VM(s) with a clock icon. 
+
+![UTM Backup Manager - Backup running](docs/screenshots/03-backup-running.png)
+
+The progress shows the percentage and the copied size, for example `31 % copied (15.1 of 48.3 GB)`, 
+and the currently backed-up VM shows its own copied and total size, for example `5.3 / 17.8 GB`. 
+The browser tab title shows the running backup or deletion, and a finished job is shown there until 
+you focus the tab again.
 
 ![UTM Backup Manager - Backup Progress](docs/screenshots/03-backup-progress.png)
 
